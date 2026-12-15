@@ -89,6 +89,7 @@ Confirm these are current before quoting them as the company's prices.
 | City, State | Date | File |
 |---|---|---|
 | Williamson, NY | 2026-11-02 | pages/hood-cleaning-williamson-ny.md |
+| New York (Blog: What Is Included in Kitchen Exhaust Cleaning) | 2026-12-09 | blogs/what-is-included-in-kitchen-exhaust-cleaning-in-new-york.md |
 
 ## GBP Post Tracker
 Updated after every GBP post. Rotate structures, openings, and CTAs per templates/gbp-post-templates.md.

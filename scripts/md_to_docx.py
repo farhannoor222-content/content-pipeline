@@ -57,7 +57,7 @@ def convert(md_path: Path) -> Path:
     text = md_path.read_text(encoding="utf-8")
     doc = Document()
     # Page heading sizes (house standard): H1 18 pt, H2 16 pt, H3 14 pt.
-    for name, size in (("Heading 1", 18), ("Heading 2", 16), ("Heading 3", 14)):
+    for name, size in (("Heading 1", 18), ("Heading 2", 16), ("Heading 3", 14), ("Heading 4", 12)):
         doc.styles[name].font.size = Pt(size)
 
     # Front matter: show the meta description as a labeled paragraph.
@@ -74,7 +74,7 @@ def convert(md_path: Path) -> Path:
         line = line.strip()
         if not line:
             continue
-        m = re.match(r"^(#{1,3})\s+(.*)$", line)
+        m = re.match(r"^(#{1,4})\s+(.*)$", line)
         if m:
             h = doc.add_heading(level=len(m.group(1)))
             add_inline(h, m.group(2))

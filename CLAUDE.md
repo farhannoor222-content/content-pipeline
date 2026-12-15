@@ -37,6 +37,9 @@ Some requests come from a specific project manager. When the person says a page 
 ## Neighborhood Pages
 Until a dedicated neighborhood template exists, write a neighborhood page (e.g., "Hillcrest, Jacksonville, FL (neighborhood page)") with `templates/location-page-template.md`, treating the neighborhood as the place. Use "[Neighborhood], [City], [ST]" in the H1 and meta phrase (e.g., "tree service in Hillcrest, Jacksonville, FL"). Neighborhood populations are rarely published, so use Tier 2 counts unless a population is found. Save to `clients/[business-slug]/pages/[neighborhood-slug]-[city-slug]-[state].md`. In the trackers, log Page Type as "Neighborhood".
 
+## Hazardous Tree Removal Pages
+A "Hazardous Tree Removal in [City, ST]" request (or "hazardous tree removal page") follows `templates/hazardous-tree-removal-page-template.md`, not `templates/service-location-page-template.md`. All other steps stay the same as for service pages: read the client files, research the city, apply `templates/tone-and-qa-rules.md`, save to `clients/[business-slug]/pages/hazardous-tree-removal-[city-slug]-[state].md`, convert to .docx, give the download link and update the trackers (Page Type "Hazardous Tree Removal").
+
 ## Arborist Page Requests
 Separate page type from the location pages above. Recognize it when the person asks for an "arborist page," "arborist service page," or "arborist service in [City, ST]" for a client. This takes priority over the Default Request Format, so don't ask which page type, even for the Main Targeted City. One request may name 2 to 3 locations. Write one page per location.
 
@@ -71,6 +74,18 @@ When the person gives blog titles with links and excerpts, write GBP blog promot
 4. Save to clients/[business-slug]/gbp-posts/ and update the tracker.
 
 Do all of this without asking for confirmation at each step, same as location pages. Only ask when something genuinely blocks progress (topics not given, business name in a tab doesn't match any client folder, review post given with no screenshot or link).
+
+## Blog Article Requests
+Separate page type. Recognize it when the person asks for a "blog," "blog article," or gives a question-style title for a client (e.g., "Tree Removal Cost in Winchester, KY, 3in1 Tree Service"). The title is the H1. Do not ask which page type.
+
+1. Find the client folder and read `about.md`, `customer-persona.md`, and `pipeline-notes.md` (services, USPs, phone, other services, claims the files support).
+2. Use any answer hint the person gives. If none, research the real answer (local prices, seasons, species, climate) and use only facts that can be supported.
+3. Follow `templates/blog-article-template.md` exactly: answer-first intro, CTA paragraph, explanation H2 with H3s and 3 H4s, solution H2 with 5 bullets, client CTA H2. Apply `templates/tone-and-qa-rules.md` for banned words, skipping tree-only and page-only parts (Service Definitions, keyword density).
+4. Run the blog QA checklist, including word counts per part and reading level. Report the counts in the reply.
+5. Save to `clients/[business-slug]/blogs/[blog-slug].md`, convert with `python3 scripts/md_to_docx.py <blog.md>` (supports H1 to H4), and give the person a download link.
+6. Log it in the client's `pipeline-notes.md` Pages Written table (Page Type "Blog").
+
+Extra instructions in the request override the defaults for that blog. Do not ask for confirmation at each step. Ask only if something genuinely blocks progress (client folder missing, city unclear).
 
 ## Location Pages for Non-Tree Clients
 A "[Service] in [City, ST]" request for a non-tree client uses that industry's location template instead of the tree templates, with the same steps as tree location pages (research, QA, save to `clients/[business-slug]/pages/[service-slug]-[city-slug]-[state].md`, .docx, tracker update):
