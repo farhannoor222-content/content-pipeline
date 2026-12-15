@@ -37,6 +37,14 @@ Some requests come from a specific project manager. When the person says a page 
 ## Neighborhood Pages
 Until a dedicated neighborhood template exists, write a neighborhood page (e.g., "Hillcrest, Jacksonville, FL (neighborhood page)") with `templates/location-page-template.md`, treating the neighborhood as the place. Use "[Neighborhood], [City], [ST]" in the H1 and meta phrase (e.g., "tree service in Hillcrest, Jacksonville, FL"). Neighborhood populations are rarely published, so use Tier 2 counts unless a population is found. Save to `clients/[business-slug]/pages/[neighborhood-slug]-[city-slug]-[state].md`. In the trackers, log Page Type as "Neighborhood".
 
+## Fallen Tree Blog Requests
+Recognize it when the person says "fallen tree blog," or gives an urgent what-to-do title such as "A Tree Fell on My House," "Tree on My Car," "Tree on Power Line," or "Storm Damage: What to Do." This takes priority over Blog Article Requests above.
+
+1. Find the client folder and read `about.md`, `customer-persona.md`, and `pipeline-notes.md` for services, USPs, review count (use only if real), and links. Take state, local species, weather and soil from the request. If missing, research real facts for that state and use only what can be supported.
+2. Follow `templates/fallen-tree-blog-prompt.md` exactly: structure, tone, localization rules, and QA.
+3. Every H2 is a question, except "Frequently Asked Questions."
+4. Save to `clients/[business-slug]/blogs/[blog-slug].md`, convert with `python3 scripts/md_to_docx.py <blog.md>`, give the download link, and log it in `pipeline-notes.md` (Page Type "Blog").
+
 ## Hazardous Tree Removal Pages
 A "Hazardous Tree Removal in [City, ST]" request (or "hazardous tree removal page") follows `templates/hazardous-tree-removal-page-template.md`, not `templates/service-location-page-template.md`. All other steps stay the same as for service pages: read the client files, research the city, apply `templates/tone-and-qa-rules.md`, save to `clients/[business-slug]/pages/hazardous-tree-removal-[city-slug]-[state].md`, convert to .docx, give the download link and update the trackers (Page Type "Hazardous Tree Removal").
 
