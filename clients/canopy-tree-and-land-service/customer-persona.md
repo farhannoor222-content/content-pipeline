@@ -1,8 +1,8 @@
-# Canopy Tree & Land Service Customer Profile
+# Canopy Tree and Land Service Customer Profile
 
 ## Target Client Overview
 
-Canopy Tree Service’s primary customers are Ocala homeowners, landlords, and small commercial-property managers who need dependable tree care for safety, curb appeal, storm preparation, and routine maintenance. They value licensed, insured local crews, clear pricing, fast emergency response, and respectful service. Many own established single-family homes with mature oaks, pines, and palms that require trimming, removal, assessments, or debris cleanup. Ocala’s mix of owner-occupied homes, aging tree canopy, and frequent storm exposure creates steady demand for both preventive care and 24/7 emergency work.
+Canopy Tree and Land Service’s primary customers are Ocala homeowners, landlords, and small commercial-property managers who need dependable tree care for safety, curb appeal, storm preparation, and routine maintenance. They value licensed, insured local crews, clear pricing, fast emergency response, and respectful service. Many own established single-family homes with mature oaks, pines, and palms that require trimming, removal, assessments, or debris cleanup. Ocala’s mix of owner-occupied homes, aging tree canopy, and frequent storm exposure creates steady demand for both preventive care and 24/7 emergency work.
 
 ## Demographics
 
@@ -113,7 +113,7 @@ Ocala’s housing stock includes a large share of detached single-family homes, 
 
 ## Key characteristics of the Customer
 
-The ideal Canopy Tree Service customer is a property owner or manager who recognizes that trees affect safety, appearance, insurance risk, and long-term property value. They may not know exactly what service they need, but they want a local professional to assess the situation, explain options clearly, and complete the work safely. Many are motivated by storm concerns, overgrown trees, damaged limbs, poor curb appeal, or the need to protect homes, tenants, vehicles, and landscaping.
+The ideal Canopy Tree and Land Service customer is a property owner or manager who recognizes that trees affect safety, appearance, insurance risk, and long-term property value. They may not know exactly what service they need, but they want a local professional to assess the situation, explain options clearly, and complete the work safely. Many are motivated by storm concerns, overgrown trees, damaged limbs, poor curb appeal, or the need to protect homes, tenants, vehicles, and landscaping.
 
 * They value a licensed and insured local company because tree work involves property damage and personal-safety risks.
 * They want fast answers, especially when a limb is hanging, a tree is leaning, or storm damage has occurred.
@@ -486,11 +486,11 @@ Customers want a safe, attractive, functional property without the stress of man
 * HOAs and property managers want landscapes that reflect well on the entire community.
 * Customers value local businesses that contribute to the local economy and understand area conditions.
 * Preserving healthy trees where safe helps maintain Ocala’s green character and mature-tree appeal.
-* Canopy Tree Service can position itself as a community-focused partner for safer, healthier outdoor spaces.
+* Canopy Tree and Land Service can position itself as a community-focused partner for safer, healthier outdoor spaces.
 
 ## Service Model & Pricing
 
-Canopy Tree Service should offer a simple service model built around emergency response, preventive maintenance, and comprehensive property care. This approach matches customer needs in Ocala, where homeowners and property managers may need urgent storm help, routine trimming, or a full assessment and cleanup plan. Pricing should remain transparent and project-based because tree size, access, condition, proximity to structures, and equipment needs significantly affect the final quote. Local providers commonly offer free estimates, and Ocala tree-care pricing references place average trimming around $363, stump grinding around $256, and removal around $644, although individual jobs vary widely.
+Canopy Tree and Land Service should offer a simple service model built around emergency response, preventive maintenance, and comprehensive property care. This approach matches customer needs in Ocala, where homeowners and property managers may need urgent storm help, routine trimming, or a full assessment and cleanup plan. Pricing should remain transparent and project-based because tree size, access, condition, proximity to structures, and equipment needs significantly affect the final quote. Local providers commonly offer free estimates, and Ocala tree-care pricing references place average trimming around $363, stump grinding around $256, and removal around $644, although individual jobs vary widely.
 
 ### 1. Emergency Response:
 
@@ -619,7 +619,7 @@ Customers should experience a simple, professional process from first contact th
 
 ## Problems the Service Solves
 
-Canopy Tree Service solves the practical problems that come with owning or managing trees in Ocala: dangerous limbs, storm damage, overgrowth, unhealthy trees, debris, and uncertainty about what work is needed. Customers often need more than a crew with a chainsaw; they need a local professional who can assess risk, explain options, protect property, handle cleanup, and respond quickly when an urgent situation arises. The company’s mix of trimming, removal, planting, assessments, debris removal, forestry mulching, and 24/7 emergency service addresses both immediate problems and long-term property care.
+Canopy Tree and Land Service solves the practical problems that come with owning or managing trees in Ocala: dangerous limbs, storm damage, overgrowth, unhealthy trees, debris, and uncertainty about what work is needed. Customers often need more than a crew with a chainsaw; they need a local professional who can assess risk, explain options, protect property, handle cleanup, and respond quickly when an urgent situation arises. The company’s mix of trimming, removal, planting, assessments, debris removal, forestry mulching, and 24/7 emergency service addresses both immediate problems and long-term property care.
 
 ### Emergency Issues:
 
@@ -675,7 +675,7 @@ Canopy Tree Service solves the practical problems that come with owning or manag
 
 ## Benefits of the Service
 
-Canopy Tree Service gives customers a safer, cleaner, and more attractive property while reducing the stress and risk of managing trees themselves. The company combines emergency capability with preventive care, allowing customers to address urgent hazards and prevent future problems. Its local focus, free estimates, licensed and insured service, and satisfaction guarantee address the trust and value concerns that influence hiring decisions.
+Canopy Tree and Land Service gives customers a safer, cleaner, and more attractive property while reducing the stress and risk of managing trees themselves. The company combines emergency capability with preventive care, allowing customers to address urgent hazards and prevent future problems. Its local focus, free estimates, licensed and insured service, and satisfaction guarantee address the trust and value concerns that influence hiring decisions.
 
 * Improves property safety by removing hazardous limbs and addressing storm-damaged trees.
 * Enhances curb appeal through clean trimming, debris removal, and well-maintained landscaping.
@@ -720,7 +720,7 @@ Customers should feel informed, respected, and confident from the first phone ca
 
 ## Financial Benefits
 
-Canopy Tree Service helps customers avoid expensive damage, emergency repairs, and unnecessary tree removals. Preventive trimming and assessments can identify hazards before they cause roof, vehicle, fence, or landscape damage. Transparent pricing and bundled maintenance also give customers more control over their tree-care budget.
+Canopy Tree and Land Service helps customers avoid expensive damage, emergency repairs, and unnecessary tree removals. Preventive trimming and assessments can identify hazards before they cause roof, vehicle, fence, or landscape damage. Transparent pricing and bundled maintenance also give customers more control over their tree-care budget.
 
 * Prevents costly damage to roofs, vehicles, fences, pools, and landscaping through early hazard removal.
 * Reduces emergency expenses by addressing weak or overgrown limbs before storms.
@@ -916,11 +916,11 @@ Information Gathering:
 * Maintenance-plan customers receive scheduled reminders and ongoing property recommendations.
 * Strong follow-up turns a one-time job into repeat business and neighborhood referrals.
 
-Business Name: Canopy Tree & Land Service
+Business Name: Canopy Tree and Land Service
 
 Email: canopytreeservice352@gmail.com
 
-Customer satisfaction is at the core of our mission. We strive to build lasting relationships with our clients by providing transparent communication, personalized service, and competitive pricing. Whether you are a homeowner, business owner, or property manager in Ocala, you can trust Canopy Tree Service to exceed your expectations and leave your outdoor space looking vibrant and well-maintained.
+Customer satisfaction is at the core of our mission. We strive to build lasting relationships with our clients by providing transparent communication, personalized service, and competitive pricing. Whether you are a homeowner, business owner, or property manager in Ocala, you can trust Canopy Tree and Land Service to exceed your expectations and leave your outdoor space looking vibrant and well-maintained.
 
 🌳 From Commercial to Residential🌳
 

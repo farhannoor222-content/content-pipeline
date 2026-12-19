@@ -1,6 +1,6 @@
-# About: Canopy Tree & Land Service
+# About: Canopy Tree and Land Service
 
-Company name: Canopy Tree & Land Service
+Company name: Canopy Tree and Land Service
 Website: https://canopytreeandlandservice.com/
 Target city (client brief): Ocala, FL
 Established: Not stated. The site says "08+ years of experience."
@@ -8,7 +8,7 @@ Owner/contact named in reviews: Ryan Kirk (crew lead named in reviews: Jamie). U
 
 ## About (from the website)
 
-Canopy Tree & Land Service is a local tree care company based in Ocala, FL. It serves homeowners and business owners across Ocala and nearby areas. The crew handles removals, trimming, and stump grinding. It also runs its own crane and responds to storms day or night. Estimates are free, the crew is licensed and insured, and every job comes with a 100% satisfaction guarantee.
+Canopy Tree and Land Service is a local tree care company based in Ocala, FL. It serves homeowners and business owners across Ocala and nearby areas. The crew handles removals, trimming, and stump grinding. It also runs its own crane and responds to storms day or night. Estimates are free, the crew is licensed and insured, and every job comes with a 100% satisfaction guarantee.
 
 Mission: National chains send crews who rarely know Ocala's oaks, pines, or storm seasons. Local companies know the land but often lack the equipment for big jobs. Canopy pairs local knowledge with its own crane and a crew that works day or night.
 

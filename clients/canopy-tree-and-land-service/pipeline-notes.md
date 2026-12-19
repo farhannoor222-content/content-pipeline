@@ -1,5 +1,5 @@
 ---
-business_name: Canopy Tree & Land Service
+business_name: Canopy Tree and Land Service
 industry: Tree Service
 phone: "352-817-0320"
 address: 1375 SW 80th St, Ocala, FL 34476
@@ -7,7 +7,7 @@ website: https://canopytreeandlandservice.com/
 primary_service_area: Ocala, FL
 ---
 
-# Pipeline Notes: Canopy Tree & Land Service
+# Pipeline Notes: Canopy Tree and Land Service
 
 This file holds only what `about.md` and `customer-persona.md` do not already cover: tracking data the content pipeline needs to keep pages varied and consistent.
 
@@ -49,7 +49,7 @@ Ocala neighborhoods and landmarks named on the site: Historic District, Walker P
 - Arborist Service: https://canopytreeandlandservice.com/services/arborist-service/
 - Cabling and Bracing: https://canopytreeandlandservice.com/services/cabling-and-bracing/
 
-## USPs (for H3s under "Why Choose Canopy Tree & Land Service")
+## USPs (for H3s under "Why Choose Canopy Tree and Land Service")
 Taken from the client's site. Not fixed. A better competitor-sourced USP can replace one if it passes the Thin-Content Filter and the client really offers it.
 
 - Own Crane for Big and Tight-Space Jobs
