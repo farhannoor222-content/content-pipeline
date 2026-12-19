@@ -105,6 +105,7 @@ Updated after every page. Choose a pattern or angle not used in the client's las
 ## Pages Written
 | City, State | Date | File |
 |---|---|---|
+| Ocala, FL (Press Release - Regular) | 2026-12-19 | press-releases/canopy-brings-24-7-emergency-tree-care-and-in-house-crane-to-ocala-fl.md |
 
 ## Arborist Page Tracker
 | City, State | H1 Angle | H2s Used | USP H3s | Competitor Note |
