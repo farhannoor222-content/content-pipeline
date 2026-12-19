@@ -96,6 +96,7 @@ Updated after every page. Choose a pattern or angle not used in the client's las
 ## Pages Written
 | City, State | Date | File |
 |---|---|---|
+| Southampton, PA (Press Release - Regular) | 2026-12-19 | press-releases/above-the-branch-offers-crane-service-for-large-trees-near-power-lines-southampton-pa.md |
 
 ## Arborist Page Tracker
 | City, State | H1 Angle | H2s Used | USP H3s | Competitor Note |
