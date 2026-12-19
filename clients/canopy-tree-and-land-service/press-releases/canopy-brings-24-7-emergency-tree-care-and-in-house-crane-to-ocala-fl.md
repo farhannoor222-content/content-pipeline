@@ -1,6 +1,6 @@
 # Canopy Tree and Land Service Brings 24/7 Emergency Tree Care and an In-House Crane to Ocala, FL
 
-Canopy Tree and Land Service brings 24/7 emergency tree care and an in-house crane to Ocala, Florida. The locally owned company serves homeowners and business owners across Marion County and nearby areas. Storm damage rarely follows a schedule, so the team answers calls at any hour, every day of the week. A crew arrives with chainsaws and a bucket truck and cuts the immediate hazard first. Property owners gain one local contact for urgent storm work and planned maintenance.
+Homeowners and business owners in Ocala, Florida, can call Canopy Tree and Land Service at any hour for storm damage. The locally owned company also runs its own crane for large removals across Marion County and nearby areas. Storm damage rarely follows a schedule, so the team answers calls at any hour, every day of the week. A crew arrives with chainsaws and a bucket truck and cuts the immediate hazard first. Property owners gain one local contact for urgent storm work and planned maintenance.
 
 The company owns its crane and uses it on large removals. The crane lifts heavy trunks and limbs over homes, pool screens and fences. Crews turn to it when a tree stands too close to a structure or grows too tall to climb. Lifting each section straight up keeps heavy wood off the roof and the lawn. The same setup shortens job time on tight lots, since one lift replaces many trips across the yard. Smaller jobs still go to climbers, who cut sections and lower them with ropes.
 
