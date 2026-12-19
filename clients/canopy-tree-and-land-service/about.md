@@ -2,6 +2,7 @@
 
 Company name: Canopy Tree & Land Service
 Website: https://canopytreeandlandservice.com/
+Target city (client brief): Ocala, FL
 Established: Not stated. The site says "08+ years of experience."
 Owner/contact named in reviews: Ryan Kirk (crew lead named in reviews: Jamie). Use only if the person approves.
 
@@ -106,7 +107,7 @@ Open 24 hours, 7 days a week (emergency service).
 
 ## Common Trees
 
-Live oak, laurel oak, pine, maple, palm, cypress, magnolia (site-named species). Do not add species beyond these without researching the city.
+Southern live oak, laurel oak, slash pine, sand pine, longleaf pine, cabbage palmetto (client brief). Site also names maple, cypress, magnolia.
 
 ## Common Tree Problems
 
@@ -124,3 +125,11 @@ Dead limbs, cracks, fungus, lean, lifted roots, decay, pests, and storm damage (
 * Crane removal of dead pines along a property line
 * Fence line clearing at a farm
 * Crew cleared leaves from gutters and hauled away unrelated debris
+
+## Extra USPs from the Client Brief
+
+* Precision. Power. Experience
+* Locally Owned and Operated
+* Friendly, Honest Communication
+* Always open
+* Fast emergency response

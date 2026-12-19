@@ -14,7 +14,7 @@ This file holds only what `about.md` and `customer-persona.md` do not already co
 ## Page Types
 Confirm the page type before writing.
 
-1. **Main Targeted City: Ocala, FL** (assumed from the site; confirm with the project manager)
+1. **Main Targeted City: Ocala, FL** (confirmed in the client brief)
    - Gets a general location page (uses location-page-template.md)
    - Also gets a dedicated page per service. Template: `templates/service-location-page-template.md`.
 2. **Nearby Cities**
@@ -62,18 +62,22 @@ Taken from the client's site. Not fixed. A better competitor-sourced USP can rep
 - Honest Advice Before Any Cut
 
 ## Pricing Reference (for FAQ cost answers)
-The site gives only these figures, framed as local averages for Ocala:
-- Trimming: around $363
-- Removal: $1,500 or more
-Size and access change the price. Do not invent other numbers. Say the free estimate gives the exact price.
+Canopy has no fixed price list. Pricing is project-based, with a free no-obligation estimate. Figures below are local market references from the client brief and site, not Canopy's own prices. Never state a number as Canopy's price.
+
+- Trimming: site FAQ says local averages are around $363. The brief says Ocala trimming is commonly quoted around "240 per hour" (the brief omits the $ sign, so confirm before using)
+- Removal: site FAQ says $1,500 or more. The brief says emergency removal ranges from about $360 to $1,980 depending on size and access
+- Stump grinding: priced by stump diameter and access (no figure given)
+- Crane assistance: charged separately when access or tree size requires it
+- Ocala tree-removal permit application fee: $100 (per the brief)
+- Size, height, species, condition, access, and distance to structures or utilities change the price
 
 ## Claims to Handle With Care
 - The site says "ISA Certified Arborist" in the title and badge, but "08+ years of experience" is the only age claim. No founding date is given.
 - Google rating appears as 5.0 and 4.9 on the same site. Use "40+ Google reviews" or check Google first.
 - Do not name the owner (Ryan Kirk) or crew unless the person asks.
 
-## Common Trees (from about.md)
-Live oak, laurel oak, pine, maple, palm, cypress, magnolia.
+## Common Trees
+Southern live oak, laurel oak, slash pine, sand pine, longleaf pine, cabbage palmetto (from the brief). Site also names maple, cypress, magnolia. Full detail, weather, and seasonal challenges are in `customer-persona.md`.
 
 ## Common Tree Problems (from about.md)
 Dead limbs, cracks, fungus, lean, lifted roots, decay, pests, storm damage, sandy soil weakening roots.
@@ -84,6 +88,8 @@ Dead limbs, cracks, fungus, lean, lifted roots, decay, pests, storm damage, sand
 
 ## Client-Specific Notes
 - Use city-specific location research first for a given page. Fall back to this file's Ocala details only if city research turns up nothing useful.
+- Brief USP line: "Precision. Power. Experience." Also: Locally Owned and Operated, Friendly and Honest Communication.
+- Brief also mentions planting, forestry mulching, and assessments as possible services. The site does not list them, so do not use them on pages without the project manager's OK.
 - Pool screens are a real local concern in the site's wording (Florida homes). Use where it fits naturally.
 
 ## Pattern and Angle Tracker
