@@ -121,3 +121,19 @@ Recognize an entity request when the person asks for a "[service] near [Location
 3. Follow the matching template exactly. The tree-service templates and tree Required Terms do not apply.
 4. If driving directions are not provided, ask the person to paste the Google Maps directions from the client's base to the location before writing the directions section.
 5. Save to `clients/[business-slug]/entities/[location-slug].md`, convert to .docx next to it, and give the person a download link.
+
+## Press Release Requests
+Recognize it when the person asks for a "press release" or "PR" for a client, or gives a PR title. There are five templates in `templates/`. The person picks the type. If they did not name one, ask which type before writing (this is the one question allowed here). If the request gives a title and an obvious topic, suggest the closest type and ask.
+
+| Type | Template | Use for |
+|---|---|---|
+| Regular | `templates/press-release-regular-template.md` | Standard announcement (new service, news). Third person, 6 paragraphs, about 500 words |
+| For Website | `templates/press-release-website-template.md` | PR placed on the client's website. First person, H2s, about 400 words, bold keywords |
+| Opinion Based | `templates/press-release-opinion-based-template.md` | Positions the client as the best local choice, with local info and USPs. Third person, 6 paragraphs, about 400 words |
+| Reviews | `templates/press-release-reviews-template.md` | Review milestone story. AP style, 400 to 500 words. Needs real review count, rating, platform, and quote |
+| Informative | `templates/press-release-informative-template.md` | General informative PR. Third person, about 500 words, bold keywords |
+
+1. Find the client folder and read `about.md`, `customer-persona.md`, and `pipeline-notes.md` for business facts, USPs, address, phone, and website.
+2. Follow the chosen template exactly (word counts, paragraph briefs, person, keywords). The sample titles and briefs inside a template are examples. Adapt them to the new title and topic.
+3. Apply the banned words in `templates/tone-and-qa-rules.md`. Use only facts the client files or the person support. Never invent review counts, ratings, quotes, storm names, or dates.
+4. Save to `clients/[business-slug]/press-releases/[title-slug].md`, convert with `python3 scripts/md_to_docx.py <file.md>`, give the download link, and log it in `pipeline-notes.md` Pages Written (Page Type "Press Release - [type]").
