@@ -20,6 +20,13 @@ These rules apply to every content piece. Where they conflict with a template, t
 - Before keeping a local detail, ask: does it affect the trees, the customer, or our work today? If not, leave it out. No old incidents (e.g., a flood in 2010), history, or statistics used as filler.
 - Never force a local detail into a sentence.
 
+### Neighborhoods and Landmarks
+- Before writing, search the city's neighborhoods and famous landmarks and collect at least 4 to 5 verified names.
+- Mention each neighborhood or landmark only once on a page. Use a different one in each place that needs a local detail.
+- If fewer are available, use fewer. Never repeat one to fill a gap, and never invent one. If none can be verified, leave them out.
+- This limit does not apply to the target city name, or to the neighborhood name on a neighborhood page.
+- Before saving, search the page for every name used and remove any repeat.
+
 ### Accuracy and Honest Claims
 - Every local fact must be verified for that city.
 - Every business claim must be supported by the project files or by what the person tells us. Check the project files first. If something is not there, leave it out. Do not ask for more client information and do not invent it.
