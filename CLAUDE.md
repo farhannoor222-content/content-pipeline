@@ -2,6 +2,49 @@
 
 This repo generates location pages for tree service clients. When the person gives just a city, state, and business name (nothing else), follow this process automatically without asking for more detail.
 
+## Writing, Localization and Delivery Rules (project manager feedback)
+These rules apply to every content piece. Where they conflict with a template, these rules win.
+
+### Delivery to Google Drive
+- Parent folder: https://drive.google.com/drive/folders/1dJnCQrYRvirDjQGpDxmB4Dx4duDF8yx-
+- Inside it, use one folder per business, named after the business. Reuse the folder if it already exists.
+- Name each .docx after its keyword (e.g., "Tree Removal in Winchester, KY.docx") and upload it to that business's folder.
+- Give the person the Drive link.
+
+### Localization
+- Do not mention the client's other service areas. Focus only on the city given in the request.
+- Mention that city's neighborhoods or landmarks, and facts about that city.
+- Write local information in first person and show how it shapes the work: "Because of [local condition], we [what we do differently]." Never state a local fact on its own, like a Wikipedia page.
+  - Wrong: "Winchester sits in Kentucky's Bluegrass region, where many properties have clay soil over limestone."
+  - Right: "Because many Winchester yards have clay soil over shallow limestone, we check the base of a leaning tree for lifted roots and soft ground before we decide how to take it down."
+- Before keeping a local detail, ask: does it affect the trees, the customer, or our work today? If not, leave it out. No old incidents (e.g., a flood in 2010), history, or statistics used as filler.
+- Never force a local detail into a sentence.
+
+### Accuracy and Honest Claims
+- Every local fact must be verified for that city.
+- Every business claim must be supported by the project files or by what the person tells us. Check the project files first. If something is not there, leave it out. Do not ask for more client information and do not invent it.
+- If the client has no certification on file, never write "certified arborist," "ISA certified," or imply certification. The word "arborist" alone is allowed.
+- Do not claim a license, insurance, or any other credential that is not supported.
+- Do not name equipment that small companies may not own (e.g., crane, bucket truck) unless the client files mention it.
+- Present the work the client does with confidence and expertise. Never say the client can do something it does not offer.
+
+### Sentences and Structure
+- Follow the core structure and word counts in the templates.
+- Use easy, plain language.
+- Banned: a comma followed by an "-ing" clause.
+  - Wrong: "We provide hazardous tree removal in New York, NY, taking down unsafe trees in controlled sections."
+  - Right: "We provide hazardous tree removal in New York, NY, and take unsafe trees down in controlled sections."
+- Check the whole piece for this before saving.
+
+### Intro (right after the H1)
+- The intro is very important. The first line must speak to the customer's own problem, so the reader feels we are talking about them.
+- Use local information in the opening only if it is engaging and tied directly to that problem. A dry local fact is not an opening.
+- Never stop the business sentence at "[Business] offers [service] in [City]." Add what we do or what result the customer gets.
+  - Wrong: "Our company offers hazardous tree removal in New York, NY."
+  - Right: "A heavy dead limb over your roof can make every windy night a worry. We provide hazardous tree removal in New York, NY, and take unsafe trees down in controlled sections so your family feels safe at home."
+- Do not keep starting the third sentence with "You get." Use it rarely. Rotate between a property result, a step in our work, the customer's relief, or no third sentence at all.
+- Never repeat the same intro opening or ending on back-to-back pages for a client. Check the Pattern and Angle Tracker.
+
 ## Default Request Format
 A request like "Rutland City, VT, Iconic Tree Care" or "write a page for [City, State], [Business Name]" means: generate a Nearby City location page, unless the city matches that client's "Main Targeted City" (check `clients/[business-slug]/pipeline-notes.md`), in which case ask which page type is wanted (general page, or a specific service page) since Main City has more than one page type.
 
