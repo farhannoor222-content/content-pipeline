@@ -47,6 +47,7 @@ Do not repeat the intro's setup in The Problem section.
 
 - Heading: "Customer Review".
 - Paste the customer's Google review exactly as written, with no cuts or grammar fixes. Add the reviewer name as shown on Google and "Google review, 5 stars".
+- Set the review text in italics (in Markdown, wrap it in *asterisks*). The heading and the name line stay normal.
 - This block does not count toward any word target.
 - It is the only place where direct speech is allowed. Voice, sentence, and banned word rules do not apply to it.
 
