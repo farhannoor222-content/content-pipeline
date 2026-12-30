@@ -27,11 +27,11 @@ Andrew’s All Around Tree & shrub is your trusted 𝐭𝐫𝐞𝐞 𝐬𝐞𝐫
 * Stump Grinding
 * Emergency Tree Service
 
-* Primary Service Location:  Boardman, OH
+* Primary Service Location:  New Castle, PA
 
 ### Other Service Location
 
-* New Castle
+* Boardman, OH
 * Youngstown
 * Warren
 * East Liverpool

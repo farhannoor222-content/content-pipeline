@@ -4,7 +4,7 @@ industry: Tree Service
 phone: "724-510-0852"
 address: Address: 114 Rutgers Dr, New Castle, PA 16105
 established: 7/16/2021
-main_targeted_city: Boardman, OH
+main_targeted_city: New Castle, PA
 ---
 
 # Pipeline Notes: Andrew’s All Around Tree & shrub
@@ -15,7 +15,7 @@ This file holds only what `about.md` and `customer-persona.md` do not already co
 
 ## Page Types
 
-1. **Main Targeted City: Boardman, OH**
+1. **Main Targeted City: New Castle, PA**
    - General location page: `templates/location-page-template.md`
    - Per-service pages: `templates/service-location-page-template.md`
 2. **Nearby Cities:** `templates/location-page-template.md` with population-tier word counts
@@ -63,7 +63,7 @@ Check customer-persona.md for price ranges. If it has none, research a real loca
 
 - USPs contain banned words (reword before using as headings): "utmost".
 - "Certified" is not allowed: about.md mentions no certification. "Arborist" alone is fine.
-- **Main city mismatch.** about.md's primary service location is Boardman, OH, but the business is in New Castle, PA, and the GBP text targets New Castle. Confirm which city gets the main page.
+- **Main targeted city is New Castle, PA** (confirmed 2026-12-30). Boardman, OH is another service location.
 
 ## Pattern and Angle Tracker
 Updated after every page. Choose a pattern or angle not used in the client's last 3 to 5 pages (per column).
